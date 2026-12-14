@@ -21,7 +21,7 @@ const CONFIG = {
   // 0 = Domingo, 1 = Segunda, ..., 6 = Sábado
   workingHours: {
     0: [],                              // Domingo - fechado
-    1: [[13, 20]],                      // Segunda: 13h–20h
+    1: [[8, 11.5], [13, 20.5]],                      // Segunda: 13h–20h
     2: [[8, 11.5], [13, 20.5]],             // Terça: 8h–12h e 13h–21h
     3: [[8, 11.5], [13, 20.5]],             // Quarta: 8h–12h e 13h–21h
     4: [[8, 11.5], [13, 20.5]],             // Quinta: 8h–12h e 13h–21h
