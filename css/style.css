@@ -625,7 +625,42 @@ body {
 }
 
 .hours-closed { color: var(--error); opacity: 0.6; }
+/* =============================================
+   AVISO DE HORÁRIO ESPECIAL
+   ============================================= */
+.special-card {
+  background: var(--surface);
+  border: 1px solid var(--gold-dim);
+  border-radius: var(--radius-lg);
+  padding: 24px 28px;
+  margin-top: 48px;
+}
+.special-card + .hours-card { margin-top: 20px; }
 
+.special-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.special-day {
+  font-size: 0.85rem;
+  color: var(--gold-light);
+  padding: 8px 0;
+  border-bottom: 1px solid #2a2a2a;
+}
+.special-time {
+  font-size: 0.85rem;
+  color: var(--white);
+  padding: 8px 0;
+  border-bottom: 1px solid #2a2a2a;
+  text-align: right;
+}
+
+@media (max-width: 480px) {
+  .special-card { padding: 20px 16px; }
+  .special-grid { grid-template-columns: 1fr; }
+  .special-time { text-align: left; }
+}
 /* =============================================
    FOOTER
    ============================================= */
