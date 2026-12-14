@@ -22,11 +22,11 @@ const CONFIG = {
   workingHours: {
     0: [],                              // Domingo - fechado
     1: [[13, 20]],                      // Segunda: 13h–20h
-    2: [[9, 11.5], [13.5, 20]],             // Terça: 9h–12h e 13h–20h
-    3: [[9, 11.5], [13.5, 20]],             // Quarta: 9h–12h e 13h–20h
-    4: [[9, 11.5], [13.5, 20]],             // Quinta: 9h–12h e 13h–20h
-    5: [[9, 11.5], [13.5, 20]],             // Sexta: 9h–12h e 13h–20h
-    6: [[8, 13]],                       // Sábado: 8h–13h
+    2: [[8, 11.5], [13, 20.5]],             // Terça: 8h–12h e 13h–21h
+    3: [[8, 11.5], [13, 20.5]],             // Quarta: 8h–12h e 13h–21h
+    4: [[8, 11.5], [13, 20.5]],             // Quinta: 8h–12h e 13h–21h
+    5: [[8, 11.5], [13, 20.5]],             // Sexta: 8h–12h e 13h–21h
+    6: [[8, 16.5]],                       // Sábado: 8h–17h
   },
 
   // Duração de cada janela em minutos
